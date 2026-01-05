@@ -5,32 +5,20 @@ It allows users to create, edit, delete, copy, and share text snippets — all s
 
 ✨ Features
 
-📝 Create & edit text snippets
-
-🔍 Search snippets by title
-
-📋 One-click copy to clipboard
-
-👀 View snippets in a separate route
-
-🗑️ Delete snippets instantly
-
-📅 Auto timestamp (created date)
-
-⚡ Fast & lightweight (no backend)
-
-🎨 Clean UI using Tailwind CSS
+📝 Create & edit text snippets  
+🔍 Search snippets by title  
+📋 One-click copy to clipboard  
+👀 View snippets in a separate route  
+🗑️ Delete snippets instantly  
+📅 Auto timestamp (created date)  
+⚡ Fast & lightweight (no backend)  
+🎨 Clean UI using Tailwind CSS  
 
 🛠️ Tech Stack
 
-Frontend: React
-
-State Management: Redux Toolkit
-
-Routing: React Router
-
-Styling: Tailwind CSS
-
-Notifications: React Hot Toast
-
+Frontend: React  
+State Management: Redux Toolkit  
+Routing: React Router  
+Styling: Tailwind CSS  
+Notifications: React Hot Toast  
 Storage: Local state (can be extended to localStorage / backend)
